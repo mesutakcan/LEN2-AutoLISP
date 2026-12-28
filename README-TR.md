@@ -1,6 +1,6 @@
 [English](README.md) | Türkçe
 
-# LEN2
+# LEN2 AutoLISP
 
 Açık 2B nesneleri tek adımda her iki uçtan uzatan veya kısaltan bir AutoCAD AutoLISP komutu.
 
