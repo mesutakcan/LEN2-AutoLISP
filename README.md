@@ -1,6 +1,6 @@
 English | [Türkçe](README-TR.md)
 
-# LEN2
+# LEN2 AutoLISP
 
 An AutoLISP command for AutoCAD that lengthens or shortens open 2D objects at both ends in one step.
 
